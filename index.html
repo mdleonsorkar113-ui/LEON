@@ -1082,6 +1082,8 @@
   html[data-theme] .toast { background:var(--bg); color:var(--text); border:1px solid var(--primary); }
   :focus-visible { outline:2px solid var(--primary); outline-offset:2px; }
 </style>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
 </head>
 <body>
   <div class="bg-glow"></div>
@@ -2036,4 +2038,5 @@
   });
 })();
 </script>
+<script>if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js");</script>
 </body></html>
